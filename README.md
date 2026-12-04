@@ -1,14 +1,8 @@
-# glimmer
-a cute old smart necklace!!
-not complete yet.
+# tamagochii
 
-# the schematic
-<img width="810" height="683" alt="image" src="https://github.com/user-attachments/assets/bcb200d8-7672-48e4-9aca-abe488cdf0a0" />
+# pcb
+<img width="443" height="370" alt="Screenshot 2026-11-30 at 10 00 32 PM" src="https://github.com/user-attachments/assets/33219636-069c-4b73-8734-dc69b18b258c" />
 
 
-# the pcb 
-<img width="696" height="610" alt="image" src="https://github.com/user-attachments/assets/e8306f14-603e-4735-8077-923408982a78" />
-
-# the 3d view
-
-<img width="486" height="465" alt="image" src="https://github.com/user-attachments/assets/68f74540-681a-4065-ad55-e3d8f1025ba2" />
+# schematic 
+<img width="696" height="552" alt="Screenshot 2026-11-30 at 10 00 21 PM" src="https://github.com/user-attachments/assets/18f5f712-c5be-497f-adea-47ef2f8c75b8" />

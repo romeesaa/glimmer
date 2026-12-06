@@ -1,6 +1,7 @@
 
 # first draft
-spent around 2 hours or more, making the pcb shape and the schematic.
+spent around 2.5 hours or more, making the pcb shape and the schematic.
+i initally made the shape as a bow thingy but that would be too hard to make the case of and like so i just quit and updated my pcb board shape later !
 
 # second draft 
 changed the shape of the pcb board cause i realized the case i will design for it later would be different yeah!. ended up updating the schematic.
